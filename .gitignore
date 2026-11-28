@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.idea/
+
+# Nooit committen: sleutels en data
+.env
+data/

@@ -1,0 +1,8 @@
+pandas
+numpy
+duckdb
+lightgbm
+yfinance
+scikit-learn
+python-dotenv
+pytest
